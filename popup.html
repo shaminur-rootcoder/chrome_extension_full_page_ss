@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Full Page Screenshot</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="panel">
+      <header>
+        <h1>Full Page Screenshot</h1>
+        <p id="status">Capture the current tab from top to bottom.</p>
+      </header>
+
+      <button id="capture" type="button">
+        <span id="buttonText">Capture full page</span>
+      </button>
+
+      <progress id="progress" value="0" max="100" hidden></progress>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
